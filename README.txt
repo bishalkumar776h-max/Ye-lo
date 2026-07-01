@@ -1,0 +1,1 @@
+Replace HOST, USERNAME, PASSWORD and DATABASE in db.php with your InfinityFree MySQL details, then upload all files.
